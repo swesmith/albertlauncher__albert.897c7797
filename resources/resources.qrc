@@ -1,0 +1,9 @@
+<RCC>
+    <qresource prefix="/icons/fallback/scalable">
+        <file>albert-tray.svg</file>
+        <file>albert.svg</file>
+    </qresource>
+    <qresource prefix="/icons/fallback">
+        <file>index.theme</file>
+    </qresource>
+</RCC>
